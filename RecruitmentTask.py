@@ -7,7 +7,6 @@ Created on Sat Aug  9 21:45:23 2025
 
 import pandas as pd
 import re
-# from solution import add_virtual_column
 
 # Compile regex once outside the function for performance
 _COL_NAME_RE = re.compile(r'^[A-Za-z_]+$')
@@ -35,5 +34,6 @@ def add_virtual_column(df: pd.DataFrame, role: str, new_column: str) -> pd.DataF
         return result_df
     except Exception:
         return pd.DataFrame([])
+
 
 
